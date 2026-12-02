@@ -15,7 +15,7 @@ const CONTACT = {
    ========================================================================== */
 const RESEARCH_PAPER = {
   status: 'Accepted · iSmartComp2026 (Paper #1039)',
-  isPublished: false,
+  isPublished: true,
   title:
     'Intrusion Detection in IoT Using Machine Learning and Ensemble Models',
   authors:
@@ -28,7 +28,7 @@ const RESEARCH_PAPER = {
     'iSmartComp2026 — International Conference on Intelligent and Smart Computing (MMMUT)',
   conferenceUrl: 'https://www.mmmut.ac.in/ismartcomp2026/index.html',
   year: '2026',
-  paperUrl: '', // <-- Paste proceedings DOI link here (or '/1039.pdf' locally) once published
+  paperUrl: 'https://doi.org/10.1109/iSmartComp69669.2026.11800915',
   liveAppUrl: 'https://6ednj6mjugzcxksvcnlgoj.streamlit.app/',
   codeUrl: 'https://github.com/AnmolSrivastava3000/Intrusion-Detection-System-',
   abstract:
@@ -142,7 +142,7 @@ const projects = [
       'CICIoT2023',
     ],
     type: 'research',
-    status: 'Accepted · iSmartComp2026',
+    status: 'Published · iSmartComp2026',
     image: '/images/iot-ids.png',
     imageAlt:
       'Live Streamlit interface of the IoT Intrusion Detection System showing CSV upload and 46-feature network flow data preview',
@@ -2079,7 +2079,7 @@ function Research() {
     <section className="research-section" id="research">
       <div className="container research-inner">
         <div>
-          <span className="section-kicker">02 / ACCEPTED RESEARCH PAPER</span>
+          <span className="section-kicker">02 / PUBLISHED RESEARCH PAPER</span>
           <h2>From experiments to evidence.</h2>
 
           <div className="research-status-banner">
@@ -2091,7 +2091,7 @@ function Research() {
           <p className="research-authors">{RESEARCH_PAPER.authors}</p>
 
           <p className="research-lead">
-            Accepted at the{' '}
+            published in IEEE Xplore
             <ExternalLink href={RESEARCH_PAPER.conferenceUrl}>
               <strong>
                 iSmartComp2026 International Conference on Intelligent and Smart
@@ -2250,20 +2250,26 @@ function Research() {
               Explore GitHub repo <span aria-hidden="true">↗</span>
             </ExternalLink>
 
-            {RESEARCH_PAPER.paperUrl ? (
-              <ExternalLink
-                className="text-link"
-                href={RESEARCH_PAPER.paperUrl}
-              >
-                Read published proceedings <span aria-hidden="true">↗</span>
-              </ExternalLink>
-            ) : (
-              <span className="forthcoming-pill">
-                📄 Proceedings DOI link will be added upon publication
-              </span>
-            )}
-          </div>
-        </div>
+
+<div className="publication-links">
+  <ExternalLink
+    className="text-link"
+    href={RESEARCH_PAPER.paperUrl}
+  >
+    Read published paper on IEEE Xplore
+    <span aria-hidden="true"> ↗</span>
+  </ExternalLink>
+
+  <ExternalLink
+    className="text-link"
+    href="https://doi.org/10.1109/iSmartComp69669.2026.11800915"
+  >
+    View publication DOI
+    <span aria-hidden="true"> ↗</span>
+  </ExternalLink>
+</div>
+</div>
+</div>
 
         <div className="research-facts-card">
           <span className="research-facts-title">RESEARCH METADATA</span>
