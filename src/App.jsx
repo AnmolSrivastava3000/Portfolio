@@ -115,7 +115,7 @@ const RESEARCH_PAPER = {
   confusionMatrixNote:
     'Random Forest Confusion Matrix (60,000 test flows): 35,827 True Positives · 23,970 True Negatives (99.87% benign recall) · only 7 False Positives & 196 False Negatives.',
   citation:
-    'Srivastava, A., Kumar, A., & Yaduwanshi, J. (2026). "Intrusion Detection in IoT Using Machine Learning and Ensemble Models." Accepted in iSmartComp2026 International Conference on Intelligent and Smart Computing, MMMUT Gorakhpur (Paper #1039).',
+    'A. Srivastava, A. Kumar and J. Yaduwanshi, "Intrusion Detection in IoT Using Machine Learning and Ensemble Models," 2026 International Conference on Intelligent and Smart Computing (iSmartComp), Gorakhpur, India, 2026, pp. 364-368, doi: 10.1109/iSmartComp69669.2026.11800915. keywords: {Modeling;Internet of Things;Random forests;Accuracy;Machine learning;Training;Intrusion detection;Logistic regression;Voting;Testing;Internet of Things;Logistic Regression;ROC-AUC;Ensemble Learning;Random Forest;XGBoost;Decision Tree;Voting Classifier;Intrusion Detection System;Machine Learning},',
 }
 
 const projects = [
