@@ -151,7 +151,7 @@ const projects = [
       'https://github.com/AnmolSrivastava3000/Intrusion-Detection-System-',
     demo: 'https://6ednj6mjugzcxksvcnlgoj.streamlit.app/',
     demoLabel: 'Live Streamlit app',
-    conferenceUrl: 'https://www.mmmut.ac.in/ismartcomp2026/index.html',
+    conferenceUrl: 'https://ieeexplore.ieee.org/document/11800915',
     linkLabel: 'Explore source code',
   },
   {
